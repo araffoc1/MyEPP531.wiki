@@ -18,12 +18,12 @@ From here we will need to load the tools for our bwa:
 
 In order to run our bwa we will need to use the following command:
 `bwa mem -t 6 \
-> Solenopsis_invicta_genome_index/UNIL_Sinv_3.0.fasta \
-> SRR6922233_1.fastq \
-> | samtools view -bSh \
-> | samtools sort \
-> -@ 6 \
-> -o SRR6922233_sorted.bam`
+Solenopsis_invicta_genome_index/UNIL_Sinv_3.0.fasta \
+SRR6922233_1.fastq \
+| samtools view -bSh \
+| samtools sort \
+-@ 6 \
+-o SRR6922233_sorted.bam`
 
 Now we can run flagstat:
 `samtools flagstat SRR6922233_sorted.bam > SRR6922233_sorted.stats`
